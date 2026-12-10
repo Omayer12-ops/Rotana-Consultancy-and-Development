@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotana Consultancy &amp; Development</title>
+<meta name="description" content="Construction, engineering consultancy, land survey, materials and property services under one roof.">
+<link rel="icon" href="images/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+document.documentElement.classList.add('js');
+try{if(sessionStorage.getItem('welcomed'))document.documentElement.classList.add('seen')}catch(e){}
+</script>
+</head>
+<body>
+
+<!-- Welcome screen: the message is set in script.js (CONFIG.welcome) -->
+<div id="welcome" role="dialog" aria-label="Welcome">
+  <img src="images/logo.svg" alt="Rotana logo" width="84" height="84">
+  <p id="wm">What does your project need today? Tell us, and we'll take care of the rest.</p>
+  <div class="bar"><i></i></div>
+</div>
+
+<header class="top">
+  <div class="wrap bar-row">
+    <a class="brand" href="#home"><img src="images/logo.svg" alt="Rotana logo" width="40" height="40"><span>Rotana</span></a>
+    <nav>
+      <a href="#services" data-i18n="n1">Services</a>
+      <a href="#about" data-i18n="n2">About</a>
+      <a href="#how" data-i18n="n3">How we work</a>
+      <a href="#contact" data-i18n="n4">Contact</a>
+    </nav>
+    <div class="actions">
+      <button id="lang" class="lang" type="button" aria-label="Switch language">EN | বাংলা</button>
+      <a class="btn sm" data-call="main" data-i18n="callbtn">Call now</a>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 data-i18n="hh">Everything you build, buy or measure, under one roof.</h1>
+        <p class="lead" data-i18n="hp">Consultancy, land survey, construction, materials and property. One trusted team, one phone call away.</p>
+        <div class="row">
+          <a class="btn" data-call="main" data-i18n="callbtn">Call now</a>
+          <a class="btn alt" href="#services" data-i18n="hb2">Our services</a>
+        </div>
+      </div>
+      <img class="roof" src="images/hero.svg" alt="Rotana Consultancy &amp; Development" width="800" height="760">
+    </div>
+  </section>
+
+  <section id="about" class="sec">
+    <div class="wrap">
+      <h2 data-i18n="at">One roof. One team. One call.</h2>
+      <p class="lead" data-i18n="ap">Rotana Consultancy &amp; Development brings every consultancy and practical solution for construction, property and development together: from land measurement to construction, interior design, genuine materials, and buying or selling flats.</p>
+      <div class="grid three">
+        <div class="card pad"><h3 data-i18n="v1t">Skilled expert team</h3><p data-i18n="v1p">Experienced civil engineers, architects and land surveyors working together.</p></div>
+        <div class="card pad"><h3 data-i18n="v2t">One call, the right expert</h3><p data-i18n="v2p">Contact our main office or hotline and we assign the best-suited expert for your project.</p></div>
+        <div class="card pad"><h3 data-i18n="v3t">Transparent and trustworthy</h3><p data-i18n="v3p">Genuine materials and proper workmanship for local and overseas clients.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="sec tint">
+    <div class="wrap">
+      <h2 data-i18n="st">Our services</h2>
+      <p class="lead" data-i18n="ss">Six ways we help you, all in one place.</p>
+      <div class="grid">
+        <article class="card"><a href="consultancy.html" tabindex="-1" aria-hidden="true"><img src="images/service-1.svg" alt="" loading="lazy" width="640" height="400"></a><div class="pad"><h3 data-i18n="s1t">All Types of Consultancy</h3><p data-i18n="s1p">Architectural design, civil and structural engineering consultancy, room layouts, modern interior design, and city corporation / Pourasabha / RAJUK plan approval guidance.</p><div class="btns"><a class="btn sm" href="consultancy.html" data-i18n="vd">View details</a><a class="btn alt sm" data-call="main" data-i18n="cab">Call about this</a></div></div></article>
+        <article class="card"><a href="land-survey.html" tabindex="-1" aria-hidden="true"><img src="images/service-2.svg" alt="" loading="lazy" width="640" height="400"></a><div class="pad"><h3 data-i18n="s2t">Land Mapping &amp; Survey</h3><p data-i18n="s2p">Accurate land measurement, boundary identification, digital land survey (e.g. Total Station) and soil testing coordination.</p><div class="btns"><a class="btn sm" href="land-survey.html" data-i18n="vd">View details</a><a class="btn alt sm" data-call="main" data-i18n="cab">Call about this</a></div></div></article>
+        <article class="card"><a href="construction.html" tabindex="-1" aria-hidden="true"><img src="images/service-3.svg" alt="" loading="lazy" width="640" height="400"></a><div class="pad"><h3 data-i18n="s3t">A-to-Z Construction Service</h3><p data-i18n="s3p">Complete turnkey building construction for residential and commercial projects, from foundation to finishing and final handover.</p><div class="btns"><a class="btn sm" href="construction.html" data-i18n="vd">View details</a><a class="btn alt sm" data-call="main" data-i18n="cab">Call about this</a></div></div></article>
+        <article class="card"><a href="expatriate-service.html" tabindex="-1" aria-hidden="true"><img src="images/service-4.svg" alt="" loading="lazy" width="640" height="400"></a><div class="pad"><span class="badge">Special Service for Expatriates / প্রবাসীদের জন্য বিশেষ সেবা</span><h3 data-i18n="s4t">Trusted Quality Check &amp; Supervision</h3><p data-i18n="s4p">For overseas (NRB) clients: we verify the quality and authenticity of materials and supervise on-site work, progress and conditions, with transparent updates by photos, videos and reports.</p><div class="btns"><a class="btn sm" href="expatriate-service.html" data-i18n="vd">View details</a><a class="btn alt sm" data-call="main" data-i18n="cab">Call about this</a></div></div></article>
+        <article class="card"><a href="material-supply.html" tabindex="-1" aria-hidden="true"><img src="images/service-5.svg" alt="" loading="lazy" width="640" height="400"></a><div class="pad"><h3 data-i18n="s5t">Construction Material Supply</h3><p data-i18n="s5p">Direct supply of verified, genuine building materials: bricks, sand, cement, steel rebar and other essentials.</p><div class="btns"><a class="btn sm" href="material-supply.html" data-i18n="vd">View details</a><a class="btn alt sm" data-call="main" data-i18n="cab">Call about this</a></div></div></article>
+        <article class="card"><a href="property-connectivity.html" tabindex="-1" aria-hidden="true"><img src="images/service-6.svg" alt="" loading="lazy" width="640" height="400"></a><div class="pad"><h3 data-i18n="s6t">Flat &amp; Property Connectivity</h3><p data-i18n="s6p">Connecting genuine buyers and sellers of flats, apartments, land and properties, with transparent verification support.</p><div class="btns"><a class="btn sm" href="property-connectivity.html" data-i18n="vd">View details</a><a class="btn alt sm" data-call="main" data-i18n="cab">Call about this</a></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="sec">
+    <div class="wrap">
+      <h2 data-i18n="ht">How we work</h2>
+      <ol class="grid three steps">
+        <li class="card pad"><h3 data-i18n="w1t">Contact us</h3><p data-i18n="w1p">Call our main office or hotline and tell us what you need.</p></li>
+        <li class="card pad"><h3 data-i18n="w2t">Expert assigned</h3><p data-i18n="w2p">We match your project with the most suitable expert.</p></li>
+        <li class="card pad"><h3 data-i18n="w3t">Work delivered</h3><p data-i18n="w3p">Quality work and genuine materials, with clear updates.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="sec dark">
+    <div class="wrap">
+      <h2 data-i18n="ct">Let's talk about your project</h2>
+      <p class="lead" data-i18n="cp">Call, message or visit. We're happy to help.</p>
+      <div class="row">
+        <a class="btn" data-call="main"><span data-i18n="lbm">Main Office</span> <b class="num"></b></a>
+        <a class="btn" data-call="hotline"><span data-i18n="lbh">Hotline</span> <b class="num"></b></a>
+        <a class="btn ghost" id="wa" target="_blank" rel="noopener" data-i18n="wa">Chat on WhatsApp</a>
+        <a class="btn ghost" id="em"><b class="num"></b></a>
+      </div>
+      <p class="addr" data-i18n="ad">Office address: House 00, Road 00, Dhaka (placeholder)</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Rotana Consultancy &amp; Development. <span data-i18n="ft">All rights reserved.</span></div>
+</footer>
+
+<a class="float" data-call="main" aria-label="Call now">📞</a>
+
+<script src="script.js"></script>
+</body>
+</html>
